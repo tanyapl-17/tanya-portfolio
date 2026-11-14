@@ -146,8 +146,8 @@ function Hero() {
 
           <a
             className="btn btn-primary resume-button"
-            href="/Tanya_Patel_resume.pdf"
-            download="Tanya_Patel_resume.pdf"
+            href="/Resume (2).pdf"
+            download="Resume (2).pdf"
           >
             <Download size={17} />
             Download Resume
