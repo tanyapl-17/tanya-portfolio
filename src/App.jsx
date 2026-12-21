@@ -146,8 +146,8 @@ function Hero() {
 
           <a
             className="btn btn-primary resume-button"
-            href="/Resume (2).pdf"
-            download="Resume (2).pdf"
+            href="/Tanya resumee.pdf"
+            download="Tanya resumee.pdf"
           >
             <Download size={17} />
             Download Resume
@@ -183,7 +183,7 @@ function Hero() {
         <aside className="profile-card reveal">
           <div className="avatar">
             <img
-              src="/tanya-photo.jpeg"
+              src="/tanya.jpeg"
               alt="Tanya Patel"
               onError={(e) => {
                 e.currentTarget.onerror = null;
