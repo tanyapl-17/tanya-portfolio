@@ -55,18 +55,8 @@ const projects = [
     preview: true,
     demoLabel: "Live Demo",
     repoLabel: "Source Code"
-  },
-  {
-    icon: Globe,
-    type: "PERSONAL WEBSITE",
-    title: "Developer Portfolio",
-    description: "A responsive personal website presenting my skills, projects, and experience in a dark neon design.",
-    tags: ["React", "CSS", "JavaScript", "Responsive Design"],
-    demo: "https://tanya-patel-portfolio.vercel.app/",
-    repo: "https://github.com/tanyapl-17/tanya-portfolio",
-    demoLabel: "Live Demo",
-    repoLabel: "Source Code"
   }
+  
 ];
 
 function Header() {
